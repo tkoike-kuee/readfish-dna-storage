@@ -162,7 +162,7 @@ class _Aligner(AlignerABC):
                     strand,
                     chunk_start,
                     chunk_end,
-                    int(score / 5),
+                    int(score / 5), # Convert score to number of matches (approximation)
                     "",
                     1,
                     1,
