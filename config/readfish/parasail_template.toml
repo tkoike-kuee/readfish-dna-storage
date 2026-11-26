@@ -1,0 +1,23 @@
+[caller_settings.dorado]
+config = "dna_r10.4.1_e8.2_400bps_5khz_fast.cfg"
+address = "ipc:///tmp/.guppy/5555"
+debug_log = "/var/log/readfish/debug_log.fq"
+
+[mapper_settings.parasail]
+fn_idx_in = "./reference/parasail/#reference_file#"
+debug_log = "/var/log/readfish/debug_log.paf"
+tsv_log = "/var/log/readfish/debug_log.tsv"
+score_rate = 0.9
+
+[[regions]]
+name = "address"
+min_chunks = 1
+max_chunks = 2
+targets = ["forward_address"]
+single_off = "unblock"
+multi_off = "unblock"
+single_on = "stop_receiving"
+multi_on = "stop_receiving"
+no_seq = "unblock"
+no_map = "unblock"
+above_max_chunks = "unblock"

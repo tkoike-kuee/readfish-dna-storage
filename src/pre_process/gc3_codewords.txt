@@ -1,0 +1,4 @@
+CCG
+CGC
+GCG
+GGC
